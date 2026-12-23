@@ -1,0 +1,22 @@
+{
+  "name": "@parsimony/ecommerce-tariff-landed-cost-2027",
+  "version": "2027.1.0",
+  "description": "Open-source 2027 US ecommerce China vs. Vietnam tariff dataset (58 categories) & zero-dependency landed-cost calculator.",
+  "type": "module",
+  "main": "./src/landedCost.mjs",
+  "homepage": "https://sourcinggoat.com/2027-tariff-index/",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/landedCost.test.mjs"
+  },
+  "keywords": [
+    "ecommerce",
+    "tariffs",
+    "section-301",
+    "landed-cost",
+    "amazon-fba",
+    "china-sourcing",
+    "vietnam-sourcing",
+    "hts"
+  ]
+}
